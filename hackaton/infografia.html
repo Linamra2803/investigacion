@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Infografía - Visibilidad del Grupo de Investigación</title>
+  <style>
+    :root{
+      --bg: #ffffff;
+      --accent: #c8102e; /* rojo */
+      --dark: #111111; /* negro intenso */
+      --muted: #6b6b6b;
+      --card-radius: 16px;
+      --gap: 18px;
+      font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    html,body{height:100%;margin:0;background:var(--bg);color:var(--dark);}
+    .container{
+      max-width:1100px;
+      margin:28px auto;
+      padding:28px;
+      box-sizing:border-box;
+    }
+
+    header{
+      display:flex;
+      align-items:center;
+      gap:18px;
+      margin-bottom:22px;
+    }
+    .logo{
+      width:104px;height:104px;border-radius:14px;
+      display:flex;align-items:center;justify-content:center;
+      background:linear-gradient(135deg, var(--accent), #8b0f1b);
+      color:white;font-weight:700;font-size:20px;
+      box-shadow:0 6px 18px rgba(200,0,30,0.12);
+    }
+    h1{font-size:28px;margin:0;}
+    p.lead{margin:6px 0 0;color:var(--muted);font-size:14px;}
+
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap:var(--gap);
+      margin-top:18px;
+    }
+
+    /* Cards */
+    .card{
+      background: white;
+      border-radius: var(--card-radius);
+      padding:20px;
+      box-shadow: 0 6px 22px rgba(17,17,17,0.06);
+      border: 1px solid #f0f0f0;
+    }
+    .card h2{
+      margin:0 0 10px 0;
+      font-size:18px;
+      color:var(--dark);
+      display:flex;align-items:center;gap:10px;
+    }
+    .badge{
+      display:inline-block;
+      padding:6px 10px;
+      border-radius:999px;
+      background:var(--accent);
+      color:white;font-weight:700;font-size:12px;
+    }
+    .small{font-size:13px;color:var(--muted);line-height:1.5}
+
+    /* List styles */
+    .list{margin:12px 0 0 0;padding:0;list-style:none}
+    .list li{display:flex;gap:12px;padding:8px 0;border-top:1px dashed #f3f3f3}
+    .list li:first-child{border-top:none}
+    .dot{
+      min-width:42px;height:42px;border-radius:10px;
+      display:flex;align-items:center;justify-content:center;
+      background:#fff4f6;border:1px solid #ffd6dd;color:var(--accent);
+      font-weight:700;
+    }
+    .li-title{font-weight:700;color:var(--dark);font-size:14px}
+    .li-desc{font-size:13px;color:var(--muted)}
+
+    /* Full width single card */
+    .full{grid-column:1 / -1}
+
+    /* Right column stats */
+    .stat{
+      display:flex;align-items:center;justify-content:space-between;
+      gap:12px;padding:14px;border-radius:12px;background:linear-gradient(90deg,#fff 0%, #fffbfb 100%);
+      box-shadow: inset 0 -1px 0 rgba(0,0,0,0.02);
+    }
+    .stat .value{font-size:22px;font-weight:800;color:var(--dark)}
+    .stat .label{font-size:12px;color:var(--muted);}
+
+    /* Footer */
+    footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .grid{grid-template-columns:1fr; padding-bottom:20px;}
+      header{gap:12px}
+      .logo{width:64px;height:64px;font-size:18px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">GrupLAC</div>
+      <div>
+        <h1>Visibilidad académica y social del Grupo de Investigación</h1>
+        <p class="lead">Análisis y recomendaciones basadas en la producción registrada en GrupLAC</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- Problema -->
+      <div class="card full" id="problema">
+        <h2><span class="badge">Problema</span> Desequilibrio en tipos de productos</h2>
+        <p class="small">
+          El grupo concentra la mayor parte de su producción en artículos científicos, lo que fortalece su visibilidad académica.
+          Sin embargo, los productos orientados a impacto social (consultorías, publicaciones divulgativas, avales) son escasos,
+          limitando la proyección y la transferencia del conocimiento hacia la comunidad y el sector productivo.
+        </p>
+      </div>
+
+      <!-- Hallazgos -->
+      <div class="card" id="hallazgos">
+        <h2>🔎 Hallazgos principales</h2>
+        <ul class="list">
+          <li>
+            <div class="dot">A</div>
+            <div>
+              <div class="li-title">Predominio de artículos</div>
+              <div class="li-desc">Los artículos científicos son el producto más frecuente y la principal fuente de visibilidad académica.</div>
+            </div>
+          </li>
+
+          <li>
+            <div class="dot">B</div>
+            <div>
+              <div class="li-title">Baja frecuencia de productos sociales</div>
+              <div class="li-desc">Consultorías y publicaciones de divulgación tienen menor presencia, pese a su impacto potencial en la sociedad.</div>
+            </div>
+          </li>
+
+          <li>
+            <div class="dot">C</div>
+            <div>
+              <div class="li-title">Moderada producción de libros y capítulos</div>
+              <div class="li-desc">Los libros aportan a la visibilidad, pero su número no es suficiente para equilibrar la producción.</div>
+            </div>
+          </li>
+
+          <li>
+            <div class="dot">D</div>
+            <div>
+              <div class="li-title">Poca diversificación</div>
+              <div class="li-desc">La concentración en productos académicos tradicionales reduce el alcance en audiencias no académicas.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Solución -->
+      <div class="card" id="solucion">
+        <h2>💡 Solución propuesta</h2>
+        <p class="small">
+          Implementar una estrategia integral para diversificar los productos del grupo y aumentar la visibilidad social sin perder impacto académico.
+        </p>
+
+        <ul class="list" style="margin-top:14px">
+          <li>
+            <div class="dot">1</div>
+            <div>
+              <div class="li-title">Incentivar divulgación</div>
+              <div class="li-desc">Crear incentivos para blogs, boletines, podcasts y talleres dirigidos a públicos no académicos.</div>
+            </div>
+          </li>
+          <li>
+            <div class="dot">2</div>
+            <div>
+              <div class="li-title">Impulsar consultorías</div>
+              <div class="li-desc">Fomentar proyectos aplicados con empresas y entidades locales para transferir conocimiento y obtener avales.</div>
+            </div>
+          </li>
+          <li>
+            <div class="dot">3</div>
+            <div>
+              <div class="li-title">Formación en comunicación</div>
+              <div class="li-desc">Capacitar a investigadores en comunicación científica y divulgación efectiva.</div>
+            </div>
+          </li>
+          <li>
+            <div class="dot">4</div>
+            <div>
+              <div class="li-title">Medir impacto</div>
+              <div class="li-desc">Incorporar métricas de impacto social (alcance, beneficiarios, contratos/consultorías) además de citas y Q-index.</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Resultado esperado y métricas -->
+      <div class="card" id="resultados">
+        <h2>🎯 Resultado esperado</h2>
+        <p class="small">Al aplicar la solución se espera:</p>
+
+        <ul class="list">
+          <li>
+            <div class="dot">A</div>
+            <div>
+              <div class="li-title">Mayor diversidad de productos</div>
+              <div class="li-desc">Aumento de consultorías, publicaciones de divulgación y avales.</div>
+            </div>
+          </li>
+
+          <li>
+            <div class="dot">B</div>
+            <div>
+              <div class="li-title">Visibilidad equilibrada</div>
+              <div class="li-desc">Mejor presencia tanto en el ámbito académico como en el social y productivo.</div>
+            </div>
+          </li>
+
+          <li>
+            <div class="dot">C</div>
+            <div>
+              <div class="li-title">Reconocimiento institucional</div>
+              <div class="li-desc">Mayor credibilidad y oportunidades de colaboración con entidades externas.</div>
+            </div>
+          </li>
+
+          <li>
+            <div class="dot">D</div>
+            <div>
+              <div class="li-title">Impacto medible</div>
+              <div class="li-desc">Indicadores claros (porcentajes de productos sociales, número de consultorías, alcance de divulgación).</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Resumen rápido / métricas -->
+      <div class="card">
+        <h2>📊 Métricas sugeridas</h2>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-top:10px">
+          <div class="stat">
+            <div>
+              <div class="value">% Productos Académicos</div>
+              <div class="label">Artículos, Libros, Eventos</div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-weight:800;font-size:20px;color:var(--accent)">Ej.: 72%</div>
+              <div class="label">Proporción sobre el total</div>
+            </div>
+          </div>
+
+          <div class="stat">
+            <div>
+              <div class="value">% Productos Sociales</div>
+              <div class="label">Consultorías, Divulgación, Avales</div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-weight:800;font-size:20px;color:#222">Ej.: 28%</div>
+              <div class="label">Proporción sobre el total</div>
+            </div>
+          </div>
+
+          <div class="stat">
+            <div>
+              <div class="value">Top 3 líneas</div>
+              <div class="label">Con mayor producción</div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-weight:800;font-size:20px;color:var(--accent)">Ej.: Educación, TIC, Salud</div>
+              <div class="label">Según conteo de productos</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <footer>
+      <div>Generado a partir del análisis de datos del archivo <strong>All_data_GrupLAC.xlsx</strong></div>
+      <div style="margin-top:8px;color:var(--muted)">Para adaptar la infografía a Canva: utiliza los bloques Problem → Hallazgos → Solución → Resultado esperado (colores: rojo, blanco, negro)</div>
+    </footer>
+  </div>
+</body>
+</html>
